@@ -12,3 +12,6 @@ La solución desarrollada para abordar la problemática de la falta de exposici�
 Con un diseño claro, atractivo y una navegación intuitiva basada en botones, la página web destaca las características del limón persa, como su calidad, tamaño y jugosidad, resaltando los beneficios de este producto para el mercado local. Además, integra una funcionalidad de envío de mensajes a través de correo electrónico, lo que permite a los clientes establecer contacto de manera rápida y eficiente. 
 
 Esta solución no solo incrementa la visibilidad de la empresa, sino que también posiciona al negocio como una opción confiable y accesible, fortaleciendo su presencia en el mercado y maximizando el potencial de sus productos.
+
+## Arquitectura
+![image](https://github.com/user-attachments/assets/a3930885-3833-46bc-b147-66d7d6cd119a)
