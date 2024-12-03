@@ -40,3 +40,5 @@ Estando en tu servicio de correo electrónico, en la cuenta del destinatario, po
 Y se asemejarán al siguiente ejemplo, pero incluirán el nombre, correo/email y mensaje que el usuario ingresó previamente:
 
 <img src="https://github.com/user-attachments/assets/1a7ff7e4-3909-4597-aef0-8a324f3d80db" alt="Arquitectura del sistema" width="500">
+
+Habiendo recibido el mensaje, se responde por medio del servicio de correo utilizado, enviando un correo electrónico a la dirección que se especificó en el mensaje.
