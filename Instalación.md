@@ -1,4 +1,4 @@
-¿Cómo instalar el ambiente de desarrollo?
+## ¿Cómo instalar el ambiente de desarrollo?
 Pre-requisitos:
 
 * Instalar Java 17 o superior.
