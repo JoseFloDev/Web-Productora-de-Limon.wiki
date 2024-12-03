@@ -20,7 +20,7 @@ En esta sección, puedes visualizar más información acerca del producto de la 
 ### Contacto
 <img src="https://github.com/user-attachments/assets/c7c1aa7c-8c14-411b-83f1-6e3493edbe0b" alt="Arquitectura del sistema" width="1000">
 
-En esta sección, puedes visualizar un formulario que servira para enviar un mensaje a la empresa, solo necesitrara poner tu nombre, correo electronico (para luego contactarte) y tu mensaje.
+En esta sección, puedes visualizar un formulario que servirá para enviar un mensaje a la empresa, solo necesitara poner tu nombre, correo electrónico (para luego contactarte) y tu mensaje, para luego presionar el botón Enviar.
 
 Si todo sale bien, serás redirigido a la siguiente pantalla de confirmación.
 
