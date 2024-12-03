@@ -29,3 +29,10 @@ Si todo sale bien, serás redirigido a la siguiente pantalla de confirmación.
 Si algo no se realizó correctamente, serás redirigido a la siguiente pantalla de error.
 
 <img src="https://github.com/user-attachments/assets/bfc939b0-e2ca-414a-aed8-c9e03b5079bd" alt="Arquitectura del sistema" width="600">
+
+## Manual usuario administrador.
+
+Habiendo realizado correctamente las configuraciones especificadas en la sección de [Configuración](https://github.com/JoseFloDev/Web-Productora-de-Limon/wiki/Configuraci%C3%B3n) de la wiki del proyecto, y una vez que la aplicación web esté desplegada en el servidor, los usuarios podrán visualizar la información de la empresa y enviar mensajes a través de la sección de contacto.
+
+### Recepción de mensajes
+Estando en tu servicio de correo electrónico, en la cuenta del destinatario, podrás ver los correos enviados por nuestra cuenta remitente. Estos correos contienen los mensajes enviados a través de nuestro formulario.
