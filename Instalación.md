@@ -24,6 +24,8 @@
 
     `spring.mail.port= El Puerto de tu servicio de correo electrónico`
 
+    (Puede que, dependiendo de tu servicio, tengas que realizar algunos otros cambios en `email.properties`, pero ya se describieron las generalidades para hacer modificaciones en el servicio de envío de mensajes a través de correo electrónico.)
+
 
 ### Ejecución en desarrollo:
 * En el IDE, ejecutar el proyecto spring con: `spring-boot:run`
