@@ -1,10 +1,10 @@
 ¿Cómo instalar el ambiente de desarrollo?
 Pre-requisitos:
 
-Instalar [Java 17](https://www.oracle.com/java/technologies/javase-downloads.html) o superior.
-Instalar [Maven](https://maven.apache.org/download.cgi).
-Instalar un IDE como [IntelliJ IDEA](https://www.jetbrains.com/idea/) o [Eclipse](https://www.eclipse.org/).
-Clonar el repositorio del proyecto desde GitHub
+Instalar Java 17 o superior.
+Instalar Maven.
+Instalar un IDE como IntelliJ IDEA o Eclipse.
+Clonar el repositorio del proyecto desde GitHub:
 
 Configuración del proyecto:
 
