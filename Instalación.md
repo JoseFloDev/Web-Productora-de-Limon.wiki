@@ -30,3 +30,16 @@
 ### Ejecución en desarrollo:
 * En el IDE, ejecutar el proyecto spring con: `spring-boot:run`
 * Acceder a la aplicación en: http://localhost:8080.
+
+
+## ¿Cómo ejecutar pruebas manualmente?
+
+### Usando IntelliJ IDEA Ultimate:
+* Abre IntelliJ y navega hasta el archivo de prueba unitaria `EmailServiceTest`.
+* Haz clic derecho sobre el archivo y selecciona la opción Run `EmailServiceTest`.
+* IntelliJ ejecutará las pruebas y mostrará un informe indicando si las pruebas pasaron o fallaron.
+
+### Usando GitHub Actions:
+* En el repositorio de GitHub, ve a la pestaña Actions.
+* Revisa el flujo de trabajo `Prueba unitarias maven.yml`. 
+* Puedes ver los resultados de las pruebas, si se pasaron o fallaron, en el registro correspondiente.
