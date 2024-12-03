@@ -36,3 +36,7 @@ Habiendo realizado correctamente las configuraciones especificadas en la secció
 
 ### Recepción de mensajes
 Estando en tu servicio de correo electrónico, en la cuenta del destinatario, podrás ver los correos enviados por nuestra cuenta remitente. Estos correos contienen los mensajes enviados a través de nuestro formulario.
+
+Y se asemejarán al siguiente ejemplo, pero incluirán el nombre, correo/email y mensaje que el usuario ingresó previamente:
+
+<img src="https://github.com/user-attachments/assets/1a7ff7e4-3909-4597-aef0-8a324f3d80db" alt="Arquitectura del sistema" width="500">
