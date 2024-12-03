@@ -1,3 +1,3 @@
 ## Descripción general
 
-Este proyecto es una aplicación web diseñada para presentar información clave sobre una empresa y servir como medio de contacto directo con sus clientes potenciales. Cuenta con un sistema de navegación intuitivo basado en botones y una funcionalidad integrada para el envío de mensajes a través de correo electrónico, facilitando la comunicación y el acceso a la información más relevante de la empresa.
+Este proyecto es una aplicación web diseñada para destacar la información clave del negocio productor de limón persa **Limonera Flores**, mejorando su exposición y facilitando el contacto directo con clientes potenciales. La plataforma cuenta con un sistema de navegación intuitivo basado en botones, que permite acceder fácilmente a la información más relevante de la empresa. Además, integra una funcionalidad para el envío de mensajes mediante correo electrónico, simplificando la comunicación y fortaleciendo las relaciones comerciales.
