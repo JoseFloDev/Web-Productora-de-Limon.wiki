@@ -14,4 +14,7 @@ Con un diseño claro, atractivo y una navegación intuitiva basada en botones, l
 Esta solución no solo incrementa la visibilidad de la empresa, sino que también posiciona al negocio como una opción confiable y accesible, fortaleciendo su presencia en el mercado y maximizando el potencial de sus productos.
 
 ## Arquitectura
-![image](https://github.com/user-attachments/assets/a3930885-3833-46bc-b147-66d7d6cd119a)
+La arquitectura de la aplicación combina un navegador web como cliente, un servidor web con Tomcat embebido, y un servidor de aplicaciones desarrollado en Spring Boot. Este último utiliza Spring Web para gestionar solicitudes, Thymeleaf para el renderizado dinámico y Java Mail Sender para enviar correos electrónicos. Los archivos estáticos (HTML, CSS) aseguran una interfaz funcional y atractiva, mientras que GitHub facilita el control de versiones e integración continua (CI/CD). Esta estructura permite presentar información clave y establecer un medio de contacto eficiente con los clientes.
+
+<img src="https://github.com/user-attachments/assets/a3930885-3833-46bc-b147-66d7d6cd119a" alt="Arquitectura del sistema" width="500">
+
