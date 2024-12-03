@@ -1,0 +1,18 @@
+## Configuración del proyecto:
+* Abrir el proyecto en el IDE.
+* Verificar que Maven descargue las dependencias correctamente.
+  `mvn clean install`
+
+* Configurar las variables de entorno para el envío de correos electrónicos en el archivo email.properties:
+
+   `spring.mail.username= Correo electrónico que usaras para enviar los correos electrónicos.`
+
+   `spring.mail.password= Contraseña del correo electrónico antes especificado.`
+
+    Si deseas cambiar a un servicio de correos que no sea Gmail tendrás que modificar también los siguientes campos:
+
+    `spring.mail.host= El Host de tu servicio de correo electrónico`
+
+    `spring.mail.port= El Puerto de tu servicio de correo electrónico`
+
+    (Puede que, dependiendo de tu servicio, tengas que realizar algunos otros cambios en `email.properties`, pero ya se describieron las generalidades para hacer modificaciones en el servicio de envío de mensajes a través de correo electrónico.)
