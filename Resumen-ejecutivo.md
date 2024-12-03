@@ -1,3 +1,7 @@
 ## Descripción general
 
 Este proyecto es una aplicación web diseñada para destacar la información clave del negocio productor de limón persa **Limonera Flores**, mejorando su exposición y facilitando el contacto directo con clientes potenciales. La plataforma cuenta con un sistema de navegación intuitivo basado en botones, que permite acceder fácilmente a la información más relevante de la empresa. Además, integra una funcionalidad para el envío de mensajes mediante correo electrónico, simplificando la comunicación y fortaleciendo las relaciones comerciales.
+
+## Problema Identificado
+
+La principal problemática enfrentada por el negocio productor de limón persa es la falta de exposición en el mercado, lo que limita las oportunidades de crecimiento. Muchos clientes potenciales, como distribuidores y negocios locales, desconocen la existencia de la empresa y sus productos. Esto afecta especialmente al limón destinado al mercado local, que, a pesar de su calidad, tamaño y jugosidad, no logra alcanzar su potencial debido a la baja visibilidad del negocio. Resolver esta situación es esencial para mejorar la presencia en el mercado, aumentar las ventas y construir relaciones comerciales sólidas, aprovechando al máximo el valor de los productos.
