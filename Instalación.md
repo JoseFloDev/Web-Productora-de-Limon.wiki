@@ -1,10 +1,11 @@
 ¿Cómo instalar el ambiente de desarrollo?
 Pre-requisitos:
 
-Instalar Java 17 o superior.
-Instalar Maven.
-Instalar un IDE como IntelliJ IDEA o Eclipse.
-Clonar el repositorio del proyecto desde GitHub:
+* Instalar Java 17 o superior.
+* Instalar Maven.
+* Instalar un IDE como IntelliJ IDEA o Eclipse.
+* Clonar el repositorio del proyecto desde GitHub:
+  `git clone https://github.com/JoseFloDev/Web-Productora-de-Limon.git`
 
 Configuración del proyecto:
 
