@@ -12,7 +12,7 @@
 * Verificar que Maven descargue las dependencias correctamente.
   `mvn clean install`
 
-* Configura las variables de entorno para el envío de correos electrónicos en el archivo email.properties. Para más detalles sobre la configuración, puedes visitar la sección de [Configuración](https://github.com/JoseFloDev/Web-Productora-de-Limon/wiki/Configuraci%C3%B3n) en la wiki del proyecto.
+* Configura las variables de entorno para el envío de correos electrónicos en el archivo `email.properties`. Para más detalles sobre la configuración, puedes visitar la sección de [Configuración](https://github.com/JoseFloDev/Web-Productora-de-Limon/wiki/Configuraci%C3%B3n) en la wiki del proyecto.
 
 ### Ejecución en desarrollo:
 * En el IDE, ejecutar el proyecto spring con: `spring-boot:run`
