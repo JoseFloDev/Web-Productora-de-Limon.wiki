@@ -25,15 +25,6 @@
     `spring.mail.port= El Puerto de tu servicio de correo electrónico`
 
 
-
-
-MAIL_PORT: Puerto SMTP.
-MAIL_USERNAME: Usuario del correo electrónico.
-MAIL_PASSWORD: Contraseña del correo electrónico.
-(Si se desea seguir utilizando Gmail, solo necesita cambiar el usuario por su correo electrónico y la contraseña.)
-
-Ejecución en desarrollo:
-En el IDE, ejecutar el proyecto spring con:
-`spring-boot:run`
-
-Acceder a la aplicación en: http://localhost:8080.
+### Ejecución en desarrollo:
+* En el IDE, ejecutar el proyecto spring con: `spring-boot:run`
+* Acceder a la aplicación en: http://localhost:8080.
