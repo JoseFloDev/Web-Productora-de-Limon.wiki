@@ -20,3 +20,7 @@ Si deseas cambiar a un servicio de correos que no sea Gmail tendrás que modific
 
 ## Configuración del Controller para el envío y recepción de mensajes
 * Abre el archivo `FormularioController.java` que se encuentra en el paquete `controllers`
+* Modifica los String, `destinatario `y `remitente`
+  `String destinatario = "Tu correo que recibirá los mensajes";`
+  `String remitente = "Tu correo que enviara los mensajes, el cual especificaste sus credenciales en el archivo `email.properties"`;`
+
