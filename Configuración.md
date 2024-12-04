@@ -17,3 +17,6 @@ Si deseas cambiar a un servicio de correos que no sea Gmail tendrás que modific
 `spring.mail.port= El Puerto de tu servicio de correo electrónico`
 
 (Puede que, dependiendo de tu servicio, tengas que realizar algunos otros cambios en `email.properties`, pero ya se describieron las generalidades para hacer modificaciones en el servicio de envío de mensajes a través de correo electrónico.)
+
+## Configuración del Controller para el envío y recepción de mensajes
+* Abre el archivo `FormularioController.java` que se encuentra en el paquete `controllers`
