@@ -31,6 +31,9 @@
 * Ingresa a la siguiente ruta en tu carpeta:
 `Web-Productora-Limon\Web-Limonera-Flores\src\main\java\org\example\weblimoneraflores`.
 * Seleccionas el archivo `WebLimoneraFloresApplication.java`, haz clic derecho sobre él y elige la opción Run.
+
+<img src="https://github.com/user-attachments/assets/f0756327-cdce-411c-83a7-11e1b9b61bce" alt="Arquitectura del sistema" width="600">
+
 * Abre tu navegador web y accede a la aplicación en: http://localhost:8080 para comprobar que todo esté funcionando correctamente.
 * Alternativamente, en tu IDE, puedes ejecutar el proyecto Spring Boot utilizando el siguiente comando: `spring-boot:run`
 
