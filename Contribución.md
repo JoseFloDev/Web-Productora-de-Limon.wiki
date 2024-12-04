@@ -1,4 +1,4 @@
-## Guía de contribución 
+## Pasos para contribuir al proyecto
 1. Mover a la branch develop.
 1. Realizar un pull en develop para tener el código más actualizado.
 1. Crear una nueva branch basada en develop, asignándole un nombre alusivo al cambio o modificación que se realizará.
