@@ -30,6 +30,7 @@
 * En el repositorio de GitHub, ve a la pestaña Actions.
 * Revisa el flujo de trabajo `Prueba unitarias maven.yml`. 
 * Puedes ver los resultados de las pruebas, si se pasaron o fallaron, en el registro correspondiente.
+<img src="https://github.com/user-attachments/assets/ba355b97-abcf-4a59-9592-6cb138abe38c" alt="Arquitectura del sistema" width="600">
 
 ## ¿Cómo implementar la solución en producción en un ambiente local?
 
