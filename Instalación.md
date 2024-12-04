@@ -14,11 +14,6 @@
 
 * Configura las variables de entorno para el envío de correos electrónicos en el archivo `email.properties`. Para más detalles sobre la configuración, puedes visitar la sección de [Configuración](https://github.com/JoseFloDev/Web-Productora-de-Limon/wiki/Configuraci%C3%B3n) en la wiki del proyecto.
 
-### Ejecución en desarrollo:
-* En el IDE, ejecutar el proyecto spring con: `spring-boot:run`
-* Acceder a la aplicación en: http://localhost:8080.
-
-
 ## ¿Cómo ejecutar pruebas manualmente?
 
 ### Usando IntelliJ IDEA Ultimate:
@@ -30,3 +25,13 @@
 * En el repositorio de GitHub, ve a la pestaña Actions.
 * Revisa el flujo de trabajo `Prueba unitarias maven.yml`. 
 * Puedes ver los resultados de las pruebas, si se pasaron o fallaron, en el registro correspondiente.
+
+## ¿Cómo implementar la solución en producción en un ambiente local?
+
+* Ingresa a la siguiente ruta en tu carpeta:
+`Web-Productora-Limon\Web-Limonera-Flores\src\main\java\org\example\weblimoneraflores`.
+* Seleccionas el archivo `WebLimoneraFloresApplication.java`, haz clic derecho sobre él y elige la opción Run.
+* Abre tu navegador web y accede a la aplicación en: http://localhost:8080 para comprobar que todo esté funcionando correctamente.
+* Alternativamente, en tu IDE, puedes ejecutar el proyecto Spring Boot utilizando el siguiente comando: `spring-boot:run`
+
+
