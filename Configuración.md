@@ -24,6 +24,6 @@ Si deseas cambiar a un servicio de correos que no sea Gmail tendrás que modific
   
   `String destinatario = "Tu correo que recibirá los mensajes";`
 
-  `String remitente = "Tu correo que enviara los mensajes, el cual especificaste sus credenciales en el archivo `email.properties"`;`
+  `String remitente = "Tu correo que enviara los mensajes, el cual especificaste sus credenciales en el archivo email.properties";`
 
   <img src="https://github.com/user-attachments/assets/06e47c90-f835-45b6-9829-7b4dcf5fa972" alt="Arquitectura del sistema" width="600">
