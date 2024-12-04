@@ -19,7 +19,12 @@
 ### Usando IntelliJ IDEA Ultimate:
 * Abre IntelliJ y navega hasta el archivo de prueba unitaria `EmailServiceTest`.
 * Haz clic derecho sobre el archivo y selecciona la opción Run `EmailServiceTest`.
+
+<img src="https://github.com/user-attachments/assets/d3cbfe46-382e-43a7-ab53-c81b66d932a5" alt="Arquitectura del sistema" width="600">
+
 * IntelliJ ejecutará las pruebas y mostrará un informe indicando si las pruebas pasaron o fallaron.
+
+<img src="https://github.com/user-attachments/assets/23b535b7-15d1-4e0d-a59d-5016454e5116" alt="Arquitectura del sistema" width="600">
 
 ### Usando GitHub Actions:
 * En el repositorio de GitHub, ve a la pestaña Actions.
